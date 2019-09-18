@@ -1,1 +1,1 @@
-Welcome to the misc wiki!
+[[Как настроить @GitHubBot для работы с приватными репозитариями]]
